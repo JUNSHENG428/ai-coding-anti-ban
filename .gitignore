@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.tmp
+*.backup
+*.antiban-backup-*
+node_modules/
+.vscode/
+.idea/
+*.swp
